@@ -1,0 +1,57 @@
+.main-body{
+  background: #1A2980;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #26D0CE, #1A2980);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #26D0CE, #1A2980); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+height: 100vh;
+}
+
+.todo-list-maindiv{
+ background-color: white;
+ width: 50%;
+ height: 550px; 
+ margin: auto;
+}
+.todo-task-input{
+  gap: 1em;
+  padding: 10px;
+}
+
+.btn-primary{
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+.tasks-list{
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+  margin: auto;
+  width: 90%;
+}
+
+.task-btn{
+  display: flex;
+  gap: 1em;
+  padding: 10px;
+}
+
+
+.task-btn> button{
+ 
+  border-radius: 5px;
+}
+.comple{
+  color: #ecc781;
+  background-color: #1A7280;
+  width: 50px;
+  height: 45px;
+  align-items: center;
+  display: flex;
+
+}
+.comple:hover{
+  background-color: #5643db;;
+  
+}
+
